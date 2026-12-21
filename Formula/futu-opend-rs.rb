@@ -1,27 +1,27 @@
 class FutuOpendRs < Formula
   desc "Rust implementation of FutuOpenD trading gateway (TCP/REST/gRPC/WS/MCP)"
   homepage "https://futuapi.com/"
-  version "1.9.15"
+  version "1.9.16"
   license :cannot_represent # Proprietary Free Software
 
   # macOS / Linux 的 arm64 与 x86_64 包由同一 release source SHA 构建和封印。
   on_macos do
     if Hardware::CPU.arm?
       url "https://futuapi.com/releases/rs-v#{version}/futu-opend-rs-#{version}-macos-arm64.tar.gz"
-      sha256 "26298872733e81611c4217cceff6c9cc595fa35af5891e359b2eac4e637ec5ff"
+      sha256 "53ca574a3a83c06e1eb4235585a734954f24fd172cfd7e70603f3aa1f32b8f71"
     else
       url "https://futuapi.com/releases/rs-v#{version}/futu-opend-rs-#{version}-macos-x86_64.tar.gz"
-      sha256 "5b477efbb19e317af7b0f9958b03da74d982f3ca3e3e0cd57a0f533c722926bb"
+      sha256 "a3fe958e28770ece4cc78864c97db88f3c94da50f0bfd097d4db0e07234e5d0c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://futuapi.com/releases/rs-v#{version}/futu-opend-rs-#{version}-linux-aarch64.tar.gz"
-      sha256 "859eb0d5eb1a67a9ac024ce345ec61dcee5f3e04a6ca0c464736e24e5b35512d"
+      sha256 "d50a3f72e1a24661679f811614e60f7c307a8647b87391062e9d943a64297a24"
     else
       url "https://futuapi.com/releases/rs-v#{version}/futu-opend-rs-#{version}-linux-x86_64.tar.gz"
-      sha256 "ee7b3f31a7f96ca0e284e9b462f658baf7b6f72b68c96cedff144d6e8c628f79"
+      sha256 "6eaab92273894f8f6f1239b77131159c24e89d8ed7e53af165f5fdf5ccc97a1b"
     end
   end
 
